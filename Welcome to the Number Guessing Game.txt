@@ -1,0 +1,12 @@
+Welcome to the Number Guessing Game!
+I'm thinking of a number between 1 and 100.
+Too high! Try again.
+Too high! Try again.
+Too high! Try again.
+Too high! Try again.
+Too high! Try again.
+Too high! Try again.
+Too high! Try again.
+Too high! Try again.
+Enter your guess: 50
+Too high! Try again.
